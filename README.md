@@ -54,3 +54,4 @@ I commission connected measurement and control systems on railway construction m
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-333?style=flat&logo=homeassistant&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-333?style=flat&logo=amazonwebservices&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-333?style=flat&logo=claude&logoColor=white)
+
